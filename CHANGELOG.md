@@ -1,3 +1,5 @@
+## [1.2.10](https://github.com/audunru/html2pdf/compare/v1.2.9...v1.2.10) (2027-01-01)
+
 ## [1.2.9](https://github.com/audunru/html2pdf/compare/v1.2.8...v1.2.9) (2026-12-09)
 
 ## [1.2.8](https://github.com/audunru/html2pdf/compare/v1.2.7...v1.2.8) (2026-12-03)
